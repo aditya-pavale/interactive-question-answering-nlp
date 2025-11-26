@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Hugging Face / Transformers cache
+.cache/
+huggingface/
+
+# Model weights
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Temporary files
+tmp_uploads/
+logs/
+
+# Datasets
+*.csv
+*.json
+*.safetensors
+*.zip
+*.tar
+*.gz
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
